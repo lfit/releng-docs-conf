@@ -438,7 +438,7 @@ jobs:
 
       - name: 'Test PyPI publishing'
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/pypi-publish-action@b60c42d3d7b32ccf4c851d9e2995530965a6e9cd  # v0.2.4
+        uses: lfreleng-actions/pypi-publish-action@aadf3ee2719ddd84008a8888ac35feeff1fd46e8  # v0.2.7
         with:
           environment: 'development'
           tag: "${{ needs.tag-validate.outputs.tag }}"
@@ -465,7 +465,7 @@ jobs:
 
       - name: 'PyPI release'
         # yamllint disable-line rule:line-length
-        uses: lfreleng-actions/pypi-publish-action@b60c42d3d7b32ccf4c851d9e2995530965a6e9cd  # v0.2.4
+        uses: lfreleng-actions/pypi-publish-action@aadf3ee2719ddd84008a8888ac35feeff1fd46e8  # v0.2.7
         with:
           environment: 'production'
           attestations: true
